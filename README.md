@@ -2,6 +2,8 @@
 
 This is a stockings ornament and it was created using KiCAD
 
+Price: $57.68
+
 Front:
 <img width="515" height="567" alt="image" src="https://github.com/user-attachments/assets/8ceeb3f0-c355-42ad-85d4-8513f48ca389" />
 
